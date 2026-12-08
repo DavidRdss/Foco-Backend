@@ -1,0 +1,4 @@
+title,description,priority,completed
+"Estudar Node.js","Revisar rotas e middlewares",high,false
+"Organizar tarefas","Separar as atividades da semana",medium,true
+"Praticar CSV","Fazer uma importação em massa",low,false
