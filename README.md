@@ -180,6 +180,10 @@ A biblioteca **csv-parse** interpreta o conteúdo CSV, enquanto **Multer** receb
     ├── package.json
     └── README.md
 
+## Integração com o frontend
+
+O frontend Foco consome os endpoints desta API. Para testar em um celular físico, inicie o servidor no computador e configure no arquivo de ambiente do frontend o IP local do computador, por exemplo http://192.168.0.15:3333/api.
+
 ## Segurança
 
 O arquivo .env contém credenciais e não deve ser enviado ao GitHub. O .gitignore já impede o envio desse arquivo. Publique apenas o .env.example, sem senhas reais.
